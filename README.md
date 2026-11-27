@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Bowen Zuo — Algebraic combinatorics, verified in Lean 4, and agents that help." src="assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/px-header-dark.svg">
+  <img alt="Bowen Zuo — Algebraic combinatorics, verified in Lean 4, and agents that help." src="assets/px-header-light.svg" width="100%">
 </picture>
 
 <br>
@@ -10,17 +10,17 @@
 下面的仓库按主题分好了类，点卡片可以看到该类的全部仓库。
 
 <p align="center">
-  <a href="https://github.com/search?q=user%3AAlexZander-666+topic%3Aalgebraic-combinatorics&type=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-math-dark.svg"><img alt="Mathematics" src="assets/card-math-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/search?q=user%3AAlexZander-666+topic%3Acodex-skill&type=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-skills-dark.svg"><img alt="Agent Skills" src="assets/card-skills-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/search?q=user%3AAlexZander-666+topic%3Adeep-learning&type=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ml-dark.svg"><img alt="Machine Learning" src="assets/card-ml-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/search?q=user%3AAlexZander-666+topic%3Allm-application&type=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-apps-dark.svg"><img alt="AI Applications" src="assets/card-apps-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/search?q=user%3AAlexZander-666+topic%3Atools&type=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tools-dark.svg"><img alt="Tools and Coursework" src="assets/card-tools-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/AlexZander-666?tab=repositories&type=fork"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-forks-dark.svg"><img alt="Forks" src="assets/card-forks-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/search?q=user%3AAlexZander-666+topic%3Aalgebraic-combinatorics&type=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/px-card-math-dark.svg"><img alt="Mathematics" src="assets/px-card-math-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/search?q=user%3AAlexZander-666+topic%3Acodex-skill&type=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/px-card-skills-dark.svg"><img alt="Agent Skills" src="assets/px-card-skills-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/search?q=user%3AAlexZander-666+topic%3Adeep-learning&type=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/px-card-ml-dark.svg"><img alt="Machine Learning" src="assets/px-card-ml-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/search?q=user%3AAlexZander-666+topic%3Allm-application&type=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/px-card-apps-dark.svg"><img alt="AI Applications" src="assets/px-card-apps-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/search?q=user%3AAlexZander-666+topic%3Atools&type=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/px-card-tools-dark.svg"><img alt="Tools and Coursework" src="assets/px-card-tools-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/AlexZander-666?tab=repositories&type=fork"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/px-card-forks-dark.svg"><img alt="Forks" src="assets/px-card-forks-light.svg" width="49%"></picture></a>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-research-dark.svg">
-  <img alt="Research" src="assets/divider-research-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/px-divider-research-dark.svg">
+  <img alt="Research" src="assets/px-divider-research-light.svg" width="100%">
 </picture>
 
 ### 组合数学 · Lean 4 形式化
@@ -55,8 +55,8 @@
 - [orthogonal-learning-food-classification](https://github.com/AlexZander-666/orthogonal-learning-food-classification) — 轻量网络中蒸馏与注意力的互补偏置
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-build-dark.svg">
-  <img alt="Building with agents" src="assets/divider-build-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/px-divider-build-dark.svg">
+  <img alt="Building with agents" src="assets/px-divider-build-light.svg" width="100%">
 </picture>
 
 ### 智能体技能 · 学术写作
@@ -103,6 +103,6 @@
 </details>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img alt="" src="assets/footer-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/px-footer-dark.svg">
+  <img alt="" src="assets/px-footer-light.svg" width="100%">
 </picture>
