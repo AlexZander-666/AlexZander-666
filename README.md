@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/px-header-dark.svg">
-  <img alt="Bowen Zuo — Algebraic combinatorics, verified in Lean 4, and agents that help." src="assets/px-header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/px-hero-dark.svg">
+  <img alt="AlexZander — Algebraic combinatorics, verified in Lean 4, and agents that help." src="assets/px-hero-light.svg" width="100%">
 </picture>
 
 <br>

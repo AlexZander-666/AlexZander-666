@@ -194,13 +194,13 @@ def header(t):
     b = [frame(0, 0, W - 2 * u, H - 2 * u, u, t, t["bg"]), dots(24, 72, W - 60, H - 100, 40, t)]
     b.append(f'<rect x="{u}" y="{u}" width="{W - 4 * u}" height="{10 * u}" fill="{t["accent"]}"/>')
     b.append(f'<rect x="{u}" y="{11 * u}" width="{W - 4 * u}" height="{u}" fill="{t["line"]}"/>')
-    b.append(text("ZANDER@ECUST: ~/PROFILE", 24, 13, 3, t["bg"]))
+    b.append(text("ALEXZANDER@ECUST: ~/PROFILE", 24, 13, 3, t["bg"]))
     for i in range(3):
         b.append(f'<rect x="{W - 92 + i * 20}" y="16" width="12" height="12" fill="{t["bg"]}"/>')
-    b.append(text("BOWEN ZUO", 64, 100, 10, t["ink"]))
+    b.append(text("ALEXZANDER", 64, 100, 10, t["ink"]))
     b.append(text("ALGEBRAIC COMBINATORICS · LEAN 4", 66, 196, 4, t["muted"]))
     b.append(text("AI AGENTS · CODEX SKILLS", 66, 240, 4, t["muted"]))
-    hello = "> HELLO, I'M ZANDER"
+    hello = "> HELLO, I'M ALEXZANDER"
     b.append(text(hello, 66, 316, 4, t["accent"]))
     cx = 66 + text_w(hello, 4) + 12
     b.append(f'<rect x="{cx}" y="316" width="20" height="28" fill="{t["accent"]}">'
@@ -270,7 +270,7 @@ if __name__ == "__main__":
     for name, t in THEMES.items():
         def put(fn, s):
             open(os.path.join(OUT, f"px-{fn}-{name}.svg"), "w", encoding="utf8", newline="\n").write(s)
-        put("header", header(t))
+        put("hero", header(t))
         put("footer", footer(t))
         for kind, *rest in CARDS:
             put(f"card-{kind}", card(kind, *rest, t))
