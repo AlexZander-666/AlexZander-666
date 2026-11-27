@@ -36,10 +36,12 @@ def svg(w, h, body, t):
 
 def header(t):
     W, H = 1200, 360
-    b = [f'<rect width="{W}" height="{H}" rx="28" fill="{t["bg"]}" stroke="{t["border"]}"/>']
+    b = [f'<defs><clipPath id="c"><rect width="{W}" height="{H}" rx="28"/></clipPath></defs>',
+         f'<rect width="{W}" height="{H}" rx="28" fill="{t["bg"]}"/>', '<g clip-path="url(#c)">']
     # soft concentric arcs on the right
-    for i, r in enumerate(range(90, 420, 46)):
+    for r in range(90, 420, 46):
         b.append(f'<circle cx="1030" cy="180" r="{r}" fill="none" stroke="{t["faint"]}" stroke-width="1.4"/>')
+    b.append('</g>')
     b.append(f'<circle cx="1030" cy="180" r="88" fill="{t["accent_soft"]}"/>')
     b.append(spark(1030, 180, 58, t["accent"], rays=12, width=11))
     b.append(f'<rect x="0" y="0" width="{W}" height="{H}" rx="28" fill="none" stroke="{t["border"]}" stroke-width="1.5"/>')
@@ -51,7 +53,7 @@ def header(t):
     chips = ["Real-rootedness", "Interlacing", "Lean 4", "AI agents", "Codex skills"]
     x = 74
     for c in chips:
-        cw = 22 + len(c) * 9.6
+        cw = 26 + len(c) * 8.4
         b.append(f'<rect x="{x}" y="278" width="{cw:.0f}" height="34" rx="17" fill="{t["card"]}" stroke="{t["border"]}"/>')
         b.append(f'<text x="{x + cw / 2:.0f}" y="300" text-anchor="middle" font-family="{SANS}" font-size="15" fill="{t["ink"]}">{c}</text>')
         x += cw + 10
@@ -81,7 +83,7 @@ CARDS = [
     ("skills", "Agent Skills", "Codex 技能与工作流", "26", "Academic writing, developer workflow, device repair"),
     ("ml", "Machine Learning", "深度学习研究代码", "7", "Fall detection, WiFi pose, GNN for power flow"),
     ("apps", "AI Applications", "大模型应用与智能体", "10", "Research agents, RAG tutoring, compliance audit"),
-    ("tools", "Tools & Coursework", "小工具与课程作业", "7", "Windows utilities, web apps, lab reports"),
+    ("tools", "Tools &amp; Coursework", "小工具与课程作业", "7", "Windows utilities, web apps, lab reports"),
     ("forks", "Forks", "关注与改造的上游项目", "9", "PyTorch, TensorRT-LLM, OpenClaw and more"),
 ]
 
