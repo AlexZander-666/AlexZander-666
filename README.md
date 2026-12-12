@@ -5,7 +5,9 @@
   进入后可拖动旋转、滚轮或双指缩放。点中央亮星俯瞰旋臂，点周围的星查看项目。
 </p>
 
-我来自华东理工大学，研究代数组合中多项式的实根与交错性质，并用 Lean 4 形式化相关证明。我也为 AI 智能体编写技能和工作流，用于科研写作、软件开发和设备排障。
+我来自华东理工大学，研究**代数组合**和**有限域上的傅里叶分析**。我尤其关心排列与集合划分的计数多项式何时只有实根，以及当规模改变时，两组根是否交错。我用 **Lean 4** 将相关证明形式化，让计算机逐步核验推导。
+
+在**机器学习**项目中，我用可穿戴设备的惯性信号检测跌倒，用 Wi-Fi 信号估计人体三维姿态。我也把文献检索、论文润色、代码协作和设备排障中的经验整理成可复用的 **Codex 技能与工作流**。
 
 [数学 20](https://alexzander-666.github.io/AlexZander-666/#math) · [智能体技能 26](https://alexzander-666.github.io/AlexZander-666/#skills) · [机器学习 7](https://alexzander-666.github.io/AlexZander-666/#ml) · [AI 应用 10](https://alexzander-666.github.io/AlexZander-666/#apps) · [工具与课程 7](https://alexzander-666.github.io/AlexZander-666/#tools) · [Forks 10](https://alexzander-666.github.io/AlexZander-666/#forks)
 
