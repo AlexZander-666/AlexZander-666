@@ -10,6 +10,42 @@
   },
   "repos": [
     {
+      "id": 1472937568,
+      "name": "long-cycle-excedance-interlacing",
+      "description": "Lean 4 verification of interlacing for long-cycle excedance polynomials",
+      "language": "Lean",
+      "stars": 1,
+      "pushed": "2026-12-14T06:58:56Z",
+      "category": "math",
+      "x": 0.366459,
+      "y": 0.682941,
+      "z": -0.402592
+    },
+    {
+      "id": 1472975562,
+      "name": "excedance-cycle-profile-mixtures",
+      "description": "Two fixed-size convex averages of simple real-rooted excedance polynomials with nonreal roots, with a Lean 4 proof",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-14T06:58:54Z",
+      "category": "math",
+      "x": 0.291847,
+      "y": 0.446834,
+      "z": -0.317135
+    },
+    {
+      "id": 1473659898,
+      "name": "ordered-partition-threshold-two",
+      "description": "A sharp three-row interlacing window for ordered partitions by nonsingleton blocks",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-14T06:58:52Z",
+      "category": "math",
+      "x": -0.533947,
+      "y": 0.677723,
+      "z": 0.58726
+    },
+    {
       "id": 1477618942,
       "name": "open-math-agents",
       "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
@@ -130,18 +166,6 @@
       "z": 0.149406
     },
     {
-      "id": 1472937568,
-      "name": "long-cycle-excedance-interlacing",
-      "description": "Lean 4 verification of interlacing for long-cycle excedance polynomials",
-      "language": "Lean",
-      "stars": 1,
-      "pushed": "2026-11-28T01:21:22Z",
-      "category": "math",
-      "x": 0.366459,
-      "y": 0.682941,
-      "z": -0.402592
-    },
-    {
       "id": 1473003775,
       "name": "hurwitz-two-profile-interlacing",
       "description": "Strict interlacing for two genus-two deformed monotone Hurwitz polynomials. Paper and Lean 4 proof by Bowen Zuo.",
@@ -152,18 +176,6 @@
       "x": -0.006046,
       "y": 0.49751,
       "z": -0.733801
-    },
-    {
-      "id": 1472975562,
-      "name": "excedance-cycle-profile-mixtures",
-      "description": "Two fixed-size convex averages of simple real-rooted excedance polynomials with nonreal roots, with a Lean 4 proof",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-11-28T01:21:11Z",
-      "category": "math",
-      "x": 0.291847,
-      "y": 0.446834,
-      "z": -0.317135
     },
     {
       "id": 1472947406,
@@ -260,18 +272,6 @@
       "x": 0.870506,
       "y": 0.372328,
       "z": -0.052424
-    },
-    {
-      "id": 1473659898,
-      "name": "ordered-partition-threshold-two",
-      "description": "A sharp three-row interlacing window for ordered partitions by nonsingleton blocks",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-11-26T21:09:32Z",
-      "category": "math",
-      "x": -0.533947,
-      "y": 0.677723,
-      "z": 0.58726
     },
     {
       "id": 1443719629,

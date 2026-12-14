@@ -11,7 +11,7 @@
 
 [数学 20](https://alexzander-666.github.io/AlexZander-666/#math) · [智能体技能 26](https://alexzander-666.github.io/AlexZander-666/#skills) · [机器学习 7](https://alexzander-666.github.io/AlexZander-666/#ml) · [AI 应用 10](https://alexzander-666.github.io/AlexZander-666/#apps) · [工具与课程 7](https://alexzander-666.github.io/AlexZander-666/#tools) · [Forks 10](https://alexzander-666.github.io/AlexZander-666/#forks)
 
-**最近更新**　[open-math-agents](https://github.com/AlexZander-666/open-math-agents) · [geometric-derivative-midpoint](https://github.com/AlexZander-666/geometric-derivative-midpoint) · [codex-supervisor](https://github.com/AlexZander-666/codex-supervisor)
+**最近更新**　[long-cycle-excedance-interlacing](https://github.com/AlexZander-666/long-cycle-excedance-interlacing) · [excedance-cycle-profile-mixtures](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures) · [ordered-partition-threshold-two](https://github.com/AlexZander-666/ordered-partition-threshold-two)
 
 <details open>
 <summary><b>组合数学 · Lean 4 形式化</b></summary>
