@@ -10,6 +10,18 @@
   },
   "repos": [
     {
+      "id": 1497284006,
+      "name": "Lefty",
+      "description": "左助 · Lefty | Windows 11 与 macOS 双语桌面快写助手。随手记下灵感，离线听写、屏幕取词、截图标注，确认后再写入目标窗口。",
+      "language": "C#",
+      "stars": 1,
+      "pushed": "2026-12-15T17:13:04Z",
+      "category": "tools",
+      "x": 0.887363,
+      "y": 0.619166,
+      "z": 0.059173
+    },
+    {
       "id": 1472937568,
       "name": "long-cycle-excedance-interlacing",
       "description": "Lean 4 verification of interlacing for long-cycle excedance polynomials",

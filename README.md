@@ -1,7 +1,7 @@
 <a href="https://alexzander-666.github.io/AlexZander-666/"><img src="assets/galaxy.svg" alt="AlexZander 的仓库星系，点击进入交互星图" width="100%"></a>
 
 <p align="center">
-  <a href="https://alexzander-666.github.io/AlexZander-666/"><b>进入交互星图 ↗</b></a> · 80 个公开仓库 · 共 78 个星标<br>
+  <a href="https://alexzander-666.github.io/AlexZander-666/"><b>进入交互星图 ↗</b></a> · 81 个公开仓库 · 共 79 个星标<br>
   进入后可拖动旋转、滚轮或双指缩放。点中央亮星俯瞰旋臂，点周围的星查看项目。
 </p>
 
@@ -9,9 +9,9 @@
 
 在**机器学习**项目中，我用可穿戴设备的惯性信号检测跌倒，用 Wi-Fi 信号估计人体三维姿态。我也把文献检索、论文润色、代码协作和设备排障中的经验整理成可复用的 **Codex 技能与工作流**。
 
-[数学 20](https://alexzander-666.github.io/AlexZander-666/#math) · [智能体技能 26](https://alexzander-666.github.io/AlexZander-666/#skills) · [机器学习 7](https://alexzander-666.github.io/AlexZander-666/#ml) · [AI 应用 10](https://alexzander-666.github.io/AlexZander-666/#apps) · [工具与课程 7](https://alexzander-666.github.io/AlexZander-666/#tools) · [Forks 10](https://alexzander-666.github.io/AlexZander-666/#forks)
+[数学 20](https://alexzander-666.github.io/AlexZander-666/#math) · [智能体技能 26](https://alexzander-666.github.io/AlexZander-666/#skills) · [机器学习 7](https://alexzander-666.github.io/AlexZander-666/#ml) · [AI 应用 10](https://alexzander-666.github.io/AlexZander-666/#apps) · [工具与课程 8](https://alexzander-666.github.io/AlexZander-666/#tools) · [Forks 10](https://alexzander-666.github.io/AlexZander-666/#forks)
 
-**最近更新**　[long-cycle-excedance-interlacing](https://github.com/AlexZander-666/long-cycle-excedance-interlacing) · [excedance-cycle-profile-mixtures](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures) · [ordered-partition-threshold-two](https://github.com/AlexZander-666/ordered-partition-threshold-two)
+**最近更新**　[Lefty](https://github.com/AlexZander-666/Lefty) · [long-cycle-excedance-interlacing](https://github.com/AlexZander-666/long-cycle-excedance-interlacing) · [excedance-cycle-profile-mixtures](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures)
 
 <details open>
 <summary><b>组合数学 · Lean 4 形式化</b></summary>
@@ -116,11 +116,15 @@
 </details>
 
 <details>
-<summary><b>其他仓库（14）</b></summary>
+<summary><b>其他仓库（15）</b></summary>
 
 **数学**
 
 [geometric-derivative-midpoint](https://github.com/AlexZander-666/geometric-derivative-midpoint) · [genus-zero-deformed-monotone-hurwitz](https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz) · [cyclotomic-tower-895449](https://github.com/AlexZander-666/cyclotomic-tower-895449) · [vertex-cone-fourth-moment](https://github.com/AlexZander-666/vertex-cone-fourth-moment)
+
+**工具与课程**
+
+[Lefty](https://github.com/AlexZander-666/Lefty)
 
 **Forks**
 
