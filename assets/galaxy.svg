@@ -112,7 +112,7 @@ text{font-family:Arial,Helvetica,sans-serif;font-weight:700;fill:#fff;text-ancho
 <path stroke="#77b2ff" stroke-width="3.5" opacity="0.8" d="M968 565h.1M1113 438h.1M182 398h.1"/>
 <path stroke="#77b2ff" stroke-width="3.5" opacity="1.0" d="M258 438h.1"/>
 </g>
-<g transform="translate(1364.2 502.3)"><g class="star" style="animation-delay:-2.8s"><circle fill="url(#blue)" r="29.0"/><circle fill="white" r="4.1"/><circle class="pulse" r="9" stroke="white" fill="none"/></g></g>
+<g transform="translate(1364.2 502.3)"><g class="star" style="animation-delay:-2.8s"><circle fill="url(#blue)" r="31.1"/><circle fill="white" r="4.4"/><circle class="pulse" r="9" stroke="white" fill="none"/></g></g>
 <g transform="translate(969.8 545.3)"><g class="star" style="animation-delay:-1.8s"><circle fill="url(#blue)" r="32.5"/><circle fill="white" r="4.6"/><circle class="pulse" r="9" stroke="white" fill="none"/></g></g>
 <g transform="translate(921.2 363.8)"><g class="star" style="animation-delay:-2.2s"><circle fill="url(#blue)" r="23.8"/><circle fill="white" r="3.4"/><circle class="pulse" r="9" stroke="white" fill="none"/></g></g>
 <g transform="translate(301.1 561.9)"><g class="star" style="animation-delay:-1.6s"><circle fill="url(#blue)" r="20.0"/><circle fill="white" r="2.9"/></g></g>

@@ -1,7 +1,7 @@
 <a href="https://alexzander-666.github.io/AlexZander-666/"><img src="assets/galaxy.svg" alt="AlexZander 的仓库星系，点击进入交互星图" width="100%"></a>
 
 <p align="center">
-  <a href="https://alexzander-666.github.io/AlexZander-666/"><b>进入交互星图 ↗</b></a> · 81 个公开仓库 · 共 80 个星标<br>
+  <a href="https://alexzander-666.github.io/AlexZander-666/"><b>进入交互星图 ↗</b></a> · 81 个公开仓库 · 共 82 个星标<br>
   进入后可拖动旋转、滚轮或双指缩放。点中央亮星俯瞰旋臂，点周围的星查看项目。
 </p>
 
@@ -57,7 +57,7 @@
 <details>
 <summary><b>智能体技能 · 学术写作</b></summary>
 
-- [nature-paper-polishing-codex-skill](https://github.com/AlexZander-666/nature-paper-polishing-codex-skill) ★ 52 — 按 Nature 标准润色学术稿件
+- [nature-paper-polishing-codex-skill](https://github.com/AlexZander-666/nature-paper-polishing-codex-skill) ★ 53 — 按 Nature 标准润色学术稿件
 - [codex-paper-production-skills](https://github.com/AlexZander-666/codex-paper-production-skills) — 期刊论文写作流程
 - [chatgpt_pro_research](https://github.com/AlexZander-666/chatgpt_pro_research) — 把 ChatGPT Pro 的深度研究结果交给 Codex 执行
 - [cnki-skills](https://github.com/AlexZander-666/cnki-skills) — 知网文献检索、筛选与期刊查询
