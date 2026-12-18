@@ -1,7 +1,7 @@
 <a href="https://alexzander-666.github.io/AlexZander-666/"><img src="assets/galaxy.svg" alt="AlexZander 的仓库星系，点击进入交互星图" width="100%"></a>
 
 <p align="center">
-  <a href="https://alexzander-666.github.io/AlexZander-666/"><b>进入交互星图 ↗</b></a> · 81 个公开仓库 · 共 82 个星标<br>
+  <a href="https://alexzander-666.github.io/AlexZander-666/"><b>进入交互星图 ↗</b></a> · 81 个公开仓库 · 共 83 个星标<br>
   进入后可拖动旋转、滚轮或双指缩放。点中央亮星俯瞰旋臂，点周围的星查看项目。
 </p>
 
