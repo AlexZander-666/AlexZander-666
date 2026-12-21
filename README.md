@@ -11,7 +11,7 @@
 
 [数学 21](https://alexzander-666.github.io/AlexZander-666/#math) · [智能体技能 26](https://alexzander-666.github.io/AlexZander-666/#skills) · [机器学习 7](https://alexzander-666.github.io/AlexZander-666/#ml) · [AI 应用 10](https://alexzander-666.github.io/AlexZander-666/#apps) · [工具与课程 10](https://alexzander-666.github.io/AlexZander-666/#tools) · [Forks 10](https://alexzander-666.github.io/AlexZander-666/#forks)
 
-**最近更新**　[kzoacn-dlog-registry](https://github.com/AlexZander-666/kzoacn-dlog-registry) · [open-math-agents](https://github.com/AlexZander-666/open-math-agents) · [solved-math-problems](https://github.com/AlexZander-666/solved-math-problems)
+**最近更新**　[open-math-agents](https://github.com/AlexZander-666/open-math-agents) · [kzoacn-dlog-registry](https://github.com/AlexZander-666/kzoacn-dlog-registry) · [solved-math-problems](https://github.com/AlexZander-666/solved-math-problems)
 
 <details open>
 <summary><b>组合数学 · Lean 4 形式化</b></summary>
