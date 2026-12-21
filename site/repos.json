@@ -10,6 +10,18 @@
   },
   "repos": [
     {
+      "id": 1504878375,
+      "name": "kzoacn-dlog-registry",
+      "description": "Independent Lean 4 re-verification of three discrete-logarithm results in kzoacn/math, a Lean-verified asymptotic corollary, and a self-evolving audit pipeline",
+      "language": "Python",
+      "stars": 0,
+      "pushed": "2026-12-20T22:13:50Z",
+      "category": "tools",
+      "x": -0.351305,
+      "y": 0.380901,
+      "z": 0.402272
+    },
+    {
       "id": 1477618942,
       "name": "open-math-agents",
       "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",

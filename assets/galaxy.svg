@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" role="img">
-<title>AlexZander · Mathematics &amp; AI · 83 个公开项目</title>
+<title>AlexZander · Mathematics &amp; AI · 84 个公开项目</title>
 <defs>
 <radialGradient id="blue">
 <stop stop-color="white" offset="0"/><stop stop-color="#76b6ff" stop-opacity=".85" offset=".1"/>
@@ -112,9 +112,10 @@ text{font-family:Arial,Helvetica,sans-serif;font-weight:700;fill:#fff;text-ancho
 <path stroke="#77b2ff" stroke-width="3.5" opacity="0.8" d="M968 565h.1M1113 438h.1M182 398h.1"/>
 <path stroke="#77b2ff" stroke-width="3.5" opacity="1.0" d="M258 438h.1"/>
 </g>
+<g transform="translate(452.0 302.8)"><g class="star" style="animation-delay:-5.1s"><circle fill="url(#gold)" r="16.8"/><circle fill="white" r="2.4"/><circle class="pulse" r="9" stroke="white" fill="none"/></g></g>
 <g transform="translate(1009.4 186.5)"><g class="star" style="animation-delay:-3.8s"><circle fill="url(#blue)" r="16.8"/><circle fill="white" r="2.4"/><circle class="pulse" r="9" stroke="white" fill="none"/></g></g>
 <g transform="translate(1038.7 545.9)"><g class="star" style="animation-delay:-1.7s"><circle fill="url(#ice)" r="18.7"/><circle fill="white" r="2.7"/><circle class="pulse" r="9" stroke="white" fill="none"/></g></g>
-<g transform="translate(697.8 546.8)"><g class="star" style="animation-delay:-0.2s"><circle fill="url(#blue)" r="19.3"/><circle fill="white" r="2.8"/><circle class="pulse" r="9" stroke="white" fill="none"/></g></g>
+<g transform="translate(697.8 546.8)"><g class="star" style="animation-delay:-0.2s"><circle fill="url(#blue)" r="19.3"/><circle fill="white" r="2.8"/></g></g>
 <g transform="translate(1076.3 237.4)"><g class="star" style="animation-delay:-1.9s"><circle fill="url(#gold)" r="24.4"/><circle fill="white" r="3.5"/></g></g>
 <g transform="translate(1364.2 502.3)"><g class="star" style="animation-delay:-2.8s"><circle fill="url(#blue)" r="32.6"/><circle fill="white" r="4.7"/></g></g>
 <g transform="translate(969.8 545.3)"><g class="star" style="animation-delay:-1.8s"><circle fill="url(#blue)" r="32.5"/><circle fill="white" r="4.6"/></g></g>
