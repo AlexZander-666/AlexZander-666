@@ -10,12 +10,24 @@
   },
   "repos": [
     {
+      "id": 1506811121,
+      "name": "pla-cert",
+      "description": "Machine-checked optimality certificates for minimum-segment piecewise-linear approximation (Lean 4, exact checker, reproducible artifact)",
+      "language": "Python",
+      "stars": 0,
+      "pushed": "2026-12-22T09:13:31Z",
+      "category": "tools",
+      "x": -0.675053,
+      "y": 0.532099,
+      "z": -0.369953
+    },
+    {
       "id": 1477618942,
       "name": "open-math-agents",
       "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
       "language": "",
       "stars": 0,
-      "pushed": "2026-12-21T15:11:04Z",
+      "pushed": "2026-12-22T03:24:18Z",
       "category": "forks",
       "x": 0.373371,
       "y": 0.249428,
