@@ -1,7 +1,7 @@
 <a href="https://alexzander-666.github.io/AlexZander-666/"><img src="assets/galaxy.svg" alt="AlexZander 的仓库星系，点击进入交互星图" width="100%"></a>
 
 <p align="center">
-  <a href="https://alexzander-666.github.io/AlexZander-666/"><b>进入交互星图 ↗</b></a> · 85 个公开仓库 · 共 83 个星标<br>
+  <a href="https://alexzander-666.github.io/AlexZander-666/"><b>进入交互星图 ↗</b></a> · 86 个公开仓库 · 共 83 个星标<br>
   进入后可拖动旋转、滚轮或双指缩放。点中央亮星俯瞰旋臂，点周围的星查看项目。
 </p>
 
@@ -9,9 +9,9 @@
 
 在**机器学习**项目中，我用可穿戴设备的惯性信号检测跌倒，用 Wi-Fi 信号估计人体三维姿态。我也把文献检索、论文润色、代码协作和设备排障中的经验整理成可复用的 **Codex 技能与工作流**。
 
-[数学 21](https://alexzander-666.github.io/AlexZander-666/#math) · [智能体技能 26](https://alexzander-666.github.io/AlexZander-666/#skills) · [机器学习 7](https://alexzander-666.github.io/AlexZander-666/#ml) · [AI 应用 10](https://alexzander-666.github.io/AlexZander-666/#apps) · [工具与课程 11](https://alexzander-666.github.io/AlexZander-666/#tools) · [Forks 10](https://alexzander-666.github.io/AlexZander-666/#forks)
+[数学 22](https://alexzander-666.github.io/AlexZander-666/#math) · [智能体技能 26](https://alexzander-666.github.io/AlexZander-666/#skills) · [机器学习 7](https://alexzander-666.github.io/AlexZander-666/#ml) · [AI 应用 10](https://alexzander-666.github.io/AlexZander-666/#apps) · [工具与课程 11](https://alexzander-666.github.io/AlexZander-666/#tools) · [Forks 10](https://alexzander-666.github.io/AlexZander-666/#forks)
 
-**最近更新**　[pla-cert](https://github.com/AlexZander-666/pla-cert) · [open-math-agents](https://github.com/AlexZander-666/open-math-agents) · [kzoacn-dlog-registry](https://github.com/AlexZander-666/kzoacn-dlog-registry)
+**最近更新**　[interval-semigroup-power-sums](https://github.com/AlexZander-666/interval-semigroup-power-sums) · [pla-cert](https://github.com/AlexZander-666/pla-cert) · [open-math-agents](https://github.com/AlexZander-666/open-math-agents)
 
 <details open>
 <summary><b>组合数学 · Lean 4 形式化</b></summary>
@@ -116,11 +116,11 @@
 </details>
 
 <details>
-<summary><b>其他仓库（19）</b></summary>
+<summary><b>其他仓库（20）</b></summary>
 
 **数学**
 
-[boros-moll-interlacing](https://github.com/AlexZander-666/boros-moll-interlacing) · [geometric-derivative-midpoint](https://github.com/AlexZander-666/geometric-derivative-midpoint) · [genus-zero-deformed-monotone-hurwitz](https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz) · [cyclotomic-tower-895449](https://github.com/AlexZander-666/cyclotomic-tower-895449) · [vertex-cone-fourth-moment](https://github.com/AlexZander-666/vertex-cone-fourth-moment)
+[interval-semigroup-power-sums](https://github.com/AlexZander-666/interval-semigroup-power-sums) · [boros-moll-interlacing](https://github.com/AlexZander-666/boros-moll-interlacing) · [geometric-derivative-midpoint](https://github.com/AlexZander-666/geometric-derivative-midpoint) · [genus-zero-deformed-monotone-hurwitz](https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz) · [cyclotomic-tower-895449](https://github.com/AlexZander-666/cyclotomic-tower-895449) · [vertex-cone-fourth-moment](https://github.com/AlexZander-666/vertex-cone-fourth-moment)
 
 **工具与课程**
 
