@@ -10,6 +10,42 @@
   },
   "repos": [
     {
+      "id": 1513853994,
+      "name": "clique-free-diameter-spanning-trees",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-27T14:33:21Z",
+      "category": "math",
+      "x": 0.837412,
+      "y": 0.595112,
+      "z": -0.297993
+    },
+    {
+      "id": 1513841315,
+      "name": "connected-sets-block-graphs",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-27T14:20:46Z",
+      "category": "math",
+      "x": -0.507462,
+      "y": 0.606332,
+      "z": -0.175884
+    },
+    {
+      "id": 1513828712,
+      "name": "graph-permutation-cycle-products",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-27T14:11:44Z",
+      "category": "math",
+      "x": 0.115372,
+      "y": 0.267203,
+      "z": 0.712686
+    },
+    {
       "id": 1513777958,
       "name": "total-clique-isolation-threshold",
       "description": "",
