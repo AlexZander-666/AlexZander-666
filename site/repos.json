@@ -10,6 +10,30 @@
   },
   "repos": [
     {
+      "id": 1513999242,
+      "name": "unicyclic-total-k-domination",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-28T13:09:11Z",
+      "category": "math",
+      "x": -0.452336,
+      "y": 0.295914,
+      "z": 0.090839
+    },
+    {
+      "id": 1473869105,
+      "name": "solved-math-problems",
+      "description": "公开组合数学成果总索引 · Mathematical results, papers, version DOIs and pinned Lean projects by Bowen Zuo",
+      "language": "",
+      "stars": 0,
+      "pushed": "2026-12-28T13:05:29Z",
+      "category": "math",
+      "x": 0.421063,
+      "y": 0.665524,
+      "z": 0.348072
+    },
+    {
       "id": 1514534607,
       "name": "cubic-gap-double-covers",
       "description": "",
@@ -82,18 +106,6 @@
       "z": 0.038341
     },
     {
-      "id": 1473869105,
-      "name": "solved-math-problems",
-      "description": "公开组合数学成果总索引 · Mathematical results, papers, version DOIs and pinned Lean projects by Bowen Zuo",
-      "language": "",
-      "stars": 0,
-      "pushed": "2026-12-28T01:33:56Z",
-      "category": "math",
-      "x": 0.421063,
-      "y": 0.665524,
-      "z": 0.348072
-    },
-    {
       "id": 1513814565,
       "name": "partition-graph-ferrers-lean",
       "description": "",
@@ -142,16 +154,16 @@
       "z": -0.036568
     },
     {
-      "id": 1513999242,
-      "name": "unicyclic-total-k-domination",
+      "id": 1513952135,
+      "name": "six-vertex-degree-monotone-saturation",
       "description": "",
       "language": "Lean",
       "stars": 0,
-      "pushed": "2026-12-27T16:37:05Z",
+      "pushed": "2026-12-27T16:04:43Z",
       "category": "math",
-      "x": -0.452336,
-      "y": 0.295914,
-      "z": 0.090839
+      "x": 0.729018,
+      "y": 0.476864,
+      "z": 0.348235
     },
     {
       "id": 1513936881,
