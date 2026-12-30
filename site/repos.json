@@ -10,6 +10,198 @@
   },
   "repos": [
     {
+      "id": 1513799681,
+      "name": "nontriangular-locally-irregular-graphs",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-30T18:15:10Z",
+      "category": "math",
+      "x": 0.635847,
+      "y": 0.395872,
+      "z": -0.450343
+    },
+    {
+      "id": 1514467257,
+      "name": "cycle-two-token-deficit",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-30T16:53:59Z",
+      "category": "math",
+      "x": -0.646239,
+      "y": 0.455468,
+      "z": 0.371783
+    },
+    {
+      "id": 1512577847,
+      "name": "simple-permutation-gamma",
+      "description": "Two-sided gamma-positivity of the descent polynomial of simple permutations",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-30T15:54:16Z",
+      "category": "math",
+      "x": 0.446115,
+      "y": 0.48143,
+      "z": 0.525272
+    },
+    {
+      "id": 1473869105,
+      "name": "solved-math-problems",
+      "description": "公开组合数学成果总索引 · Mathematical results, papers, version DOIs and pinned Lean projects by Bowen Zuo",
+      "language": "",
+      "stars": 0,
+      "pushed": "2026-12-30T09:59:47Z",
+      "category": "math",
+      "x": 0.421063,
+      "y": 0.665524,
+      "z": 0.348072
+    },
+    {
+      "id": 1513936881,
+      "name": "foata-parking-layers",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-30T09:06:19Z",
+      "category": "math",
+      "x": 0.329425,
+      "y": 0.612436,
+      "z": -0.487498
+    },
+    {
+      "id": 1514453558,
+      "name": "fort-join-power-domination",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-30T08:04:10Z",
+      "category": "math",
+      "x": 0.227985,
+      "y": 0.318632,
+      "z": 0.735955
+    },
+    {
+      "id": 1517691372,
+      "name": "harmonic-power-mean-ratio",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-30T07:48:33Z",
+      "category": "math",
+      "x": 0.471445,
+      "y": 0.2633,
+      "z": -0.715694
+    },
+    {
+      "id": 1517699166,
+      "name": "rectangular-packed-centers",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-30T07:15:03Z",
+      "category": "math",
+      "x": -0.190367,
+      "y": 0.427771,
+      "z": -0.547402
+    },
+    {
+      "id": 1514615372,
+      "name": "rake-burning-two-heights",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-30T07:07:18Z",
+      "category": "math",
+      "x": -0.563666,
+      "y": 0.271838,
+      "z": 0.62607
+    },
+    {
+      "id": 1514510559,
+      "name": "directed-cycle-power-resolving",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-30T06:57:31Z",
+      "category": "math",
+      "x": -0.338117,
+      "y": 0.680355,
+      "z": 0.8164
+    },
+    {
+      "id": 1517701078,
+      "name": "di-sk-joint-limit",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-30T06:52:46Z",
+      "category": "math",
+      "x": -0.577619,
+      "y": 0.333777,
+      "z": -0.36257
+    },
+    {
+      "id": 1517690710,
+      "name": "bipartite-diameter-second-trees",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-30T06:50:35Z",
+      "category": "math",
+      "x": -0.047791,
+      "y": 0.314548,
+      "z": -0.550417
+    },
+    {
+      "id": 1517692522,
+      "name": "perimeter-winternitz-counterexample",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-30T06:48:32Z",
+      "category": "math",
+      "x": 0.327239,
+      "y": 0.411348,
+      "z": 0.654699
+    },
+    {
+      "id": 1517695881,
+      "name": "sparse-bipartite-peaks",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-30T06:46:47Z",
+      "category": "math",
+      "x": -0.627227,
+      "y": 0.476715,
+      "z": -0.060083
+    },
+    {
+      "id": 1517692392,
+      "name": "unicyclic-contagious-sets",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-30T06:45:59Z",
+      "category": "math",
+      "x": 0.385233,
+      "y": 0.51985,
+      "z": 0.755023
+    },
+    {
+      "id": 1517690880,
+      "name": "maximum-generalized-five-independent-sets",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2026-12-30T06:42:02Z",
+      "category": "math",
+      "x": 0.10678,
+      "y": 0.357895,
+      "z": -0.112772
+    },
+    {
       "id": 1516275319,
       "name": "induced-path-family-counts",
       "description": "",
@@ -46,16 +238,16 @@
       "z": -0.400617
     },
     {
-      "id": 1473869105,
-      "name": "solved-math-problems",
-      "description": "公开组合数学成果总索引 · Mathematical results, papers, version DOIs and pinned Lean projects by Bowen Zuo",
-      "language": "",
+      "id": 1515928827,
+      "name": "six-row-grid-snakes",
+      "description": "",
+      "language": "Lean",
       "stars": 0,
-      "pushed": "2026-12-29T02:51:07Z",
+      "pushed": "2026-12-29T01:37:33Z",
       "category": "math",
-      "x": 0.421063,
-      "y": 0.665524,
-      "z": 0.348072
+      "x": 0.700534,
+      "y": 0.393523,
+      "z": 0.361266
     },
     {
       "id": 1513999242,
@@ -118,18 +310,6 @@
       "z": 0.810915
     },
     {
-      "id": 1514510559,
-      "name": "directed-cycle-power-resolving",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-28T02:23:15Z",
-      "category": "math",
-      "x": -0.338117,
-      "y": 0.680355,
-      "z": 0.8164
-    },
-    {
       "id": 1514478002,
       "name": "connected-maximum-linear-arrangements",
       "description": "",
@@ -154,30 +334,6 @@
       "z": 0.725063
     },
     {
-      "id": 1514467257,
-      "name": "cycle-two-token-deficit",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-28T01:28:19Z",
-      "category": "math",
-      "x": -0.646239,
-      "y": 0.455468,
-      "z": 0.371783
-    },
-    {
-      "id": 1514453558,
-      "name": "fort-join-power-domination",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-28T01:10:13Z",
-      "category": "math",
-      "x": 0.227985,
-      "y": 0.318632,
-      "z": 0.735955
-    },
-    {
       "id": 1514444627,
       "name": "gp3-perfect-three-colourings",
       "description": "",
@@ -200,18 +356,6 @@
       "x": 0.729018,
       "y": 0.476864,
       "z": 0.348235
-    },
-    {
-      "id": 1513936881,
-      "name": "foata-parking-layers",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-27T15:41:54Z",
-      "category": "math",
-      "x": 0.329425,
-      "y": 0.612436,
-      "z": -0.487498
     },
     {
       "id": 1513908441,
@@ -284,18 +428,6 @@
       "x": 0.115372,
       "y": 0.267203,
       "z": 0.712686
-    },
-    {
-      "id": 1513799681,
-      "name": "nontriangular-locally-irregular-graphs",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-27T13:40:57Z",
-      "category": "math",
-      "x": 0.635847,
-      "y": 0.395872,
-      "z": -0.450343
     },
     {
       "id": 1513777958,
@@ -464,18 +596,6 @@
       "x": -0.641679,
       "y": 0.319376,
       "z": -0.240311
-    },
-    {
-      "id": 1512577847,
-      "name": "simple-permutation-gamma",
-      "description": "Two-sided gamma-positivity of the descent polynomial of simple permutations",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-26T13:37:15Z",
-      "category": "math",
-      "x": 0.446115,
-      "y": 0.48143,
-      "z": 0.525272
     },
     {
       "id": 1509870721,
