@@ -1,7 +1,7 @@
 <a href="https://alexzander-666.github.io/AlexZander-666/"><img src="assets/galaxy.svg" alt="AlexZander 的仓库星系，点击进入交互星图" width="100%"></a>
 
 <p align="center">
-  <a href="https://alexzander-666.github.io/AlexZander-666/"><b>进入交互星图 ↗</b></a> · 134 个公开仓库 · 共 87 个星标<br>
+  <a href="https://alexzander-666.github.io/AlexZander-666/"><b>进入交互星图 ↗</b></a> · 130 个公开仓库 · 共 86 个星标<br>
   进入后可拖动旋转、滚轮或双指缩放。点中央亮星俯瞰旋臂，点周围的星查看项目。
 </p>
 
@@ -9,7 +9,7 @@
 
 在**机器学习**项目中，我用可穿戴设备的惯性信号检测跌倒，用 Wi-Fi 信号估计人体三维姿态。我也把文献检索、论文润色、代码协作和设备排障中的经验整理成可复用的 **Codex 技能与工作流**。
 
-[数学 70](https://alexzander-666.github.io/AlexZander-666/#math) · [智能体技能 26](https://alexzander-666.github.io/AlexZander-666/#skills) · [机器学习 7](https://alexzander-666.github.io/AlexZander-666/#ml) · [AI 应用 10](https://alexzander-666.github.io/AlexZander-666/#apps) · [工具与课程 11](https://alexzander-666.github.io/AlexZander-666/#tools) · [Forks 10](https://alexzander-666.github.io/AlexZander-666/#forks)
+[数学 70](https://alexzander-666.github.io/AlexZander-666/#math) · [智能体技能 26](https://alexzander-666.github.io/AlexZander-666/#skills) · [机器学习 3](https://alexzander-666.github.io/AlexZander-666/#ml) · [AI 应用 10](https://alexzander-666.github.io/AlexZander-666/#apps) · [工具与课程 11](https://alexzander-666.github.io/AlexZander-666/#tools) · [Forks 10](https://alexzander-666.github.io/AlexZander-666/#forks)
 
 **最近更新**　[di-sk-joint-limit](https://github.com/AlexZander-666/di-sk-joint-limit) · [induced-path-family-counts](https://github.com/AlexZander-666/induced-path-family-counts) · [nontriangular-locally-irregular-graphs](https://github.com/AlexZander-666/nontriangular-locally-irregular-graphs)
 
@@ -47,7 +47,6 @@
 <details>
 <summary><b>机器学习研究代码</b></summary>
 
-- [PhyCL_Net](https://github.com/AlexZander-666/PhyCL_Net) · [phycl-net-fall-detection](https://github.com/AlexZander-666/phycl-net-fall-detection) · [phycl-net-data-availability](https://github.com/AlexZander-666/phycl-net-data-availability) · [PhyCL-FallDetect](https://github.com/AlexZander-666/PhyCL-FallDetect) — 用可穿戴设备的惯性信号做轻量级跌倒检测
 - [mmfi-lightweight-wifi-pose](https://github.com/AlexZander-666/mmfi-lightweight-wifi-pose) — 面向部署的 WiFi-CSI 轻量级三维姿态估计
 - [hetero-gnn-acopf](https://github.com/AlexZander-666/hetero-gnn-acopf) — 用带物理约束的异构图神经网络求解交流最优潮流
 - [orthogonal-learning-food-classification](https://github.com/AlexZander-666/orthogonal-learning-food-classification) — 轻量网络中蒸馏与注意力的互补偏置
