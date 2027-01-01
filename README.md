@@ -11,7 +11,7 @@
 
 [数学 70](https://alexzander-666.github.io/AlexZander-666/#math) · [智能体技能 26](https://alexzander-666.github.io/AlexZander-666/#skills) · [机器学习 3](https://alexzander-666.github.io/AlexZander-666/#ml) · [AI 应用 10](https://alexzander-666.github.io/AlexZander-666/#apps) · [工具与课程 11](https://alexzander-666.github.io/AlexZander-666/#tools) · [Forks 10](https://alexzander-666.github.io/AlexZander-666/#forks)
 
-**最近更新**　[di-sk-joint-limit](https://github.com/AlexZander-666/di-sk-joint-limit) · [induced-path-family-counts](https://github.com/AlexZander-666/induced-path-family-counts) · [nontriangular-locally-irregular-graphs](https://github.com/AlexZander-666/nontriangular-locally-irregular-graphs)
+**最近更新**　[solved-math-problems](https://github.com/AlexZander-666/solved-math-problems) · [di-sk-joint-limit](https://github.com/AlexZander-666/di-sk-joint-limit) · [induced-path-family-counts](https://github.com/AlexZander-666/induced-path-family-counts)
 
 <details open>
 <summary><b>组合数学 · Lean 4 形式化</b></summary>

@@ -112,12 +112,12 @@ text{font-family:Arial,Helvetica,sans-serif;font-weight:700;fill:#fff;text-ancho
 <path stroke="#77b2ff" stroke-width="3.5" opacity="0.8" d="M968 565h.1M1113 438h.1M182 398h.1"/>
 <path stroke="#77b2ff" stroke-width="3.5" opacity="1.0" d="M258 438h.1"/>
 </g>
+<g transform="translate(275.0 417.5)"><g class="star" style="animation-delay:-1.7s"><circle fill="url(#ice)" r="18.7"/><circle fill="white" r="2.7"/><circle class="pulse" r="9" stroke="white" fill="none"/></g></g>
 <g transform="translate(324.2 276.9)"><g class="star" style="animation-delay:-5.6s"><circle fill="url(#blue)" r="18.1"/><circle fill="white" r="2.6"/><circle class="pulse" r="9" stroke="white" fill="none"/></g></g>
 <g transform="translate(1224.7 481.6)"><g class="star" style="animation-delay:-5.3s"><circle fill="url(#gold)" r="18.7"/><circle fill="white" r="2.7"/><circle class="pulse" r="9" stroke="white" fill="none"/></g></g>
-<g transform="translate(474.7 502.4)"><g class="star" style="animation-delay:-2.9s"><circle fill="url(#ice)" r="21.9"/><circle fill="white" r="3.1"/><circle class="pulse" r="9" stroke="white" fill="none"/></g></g>
+<g transform="translate(474.7 502.4)"><g class="star" style="animation-delay:-2.9s"><circle fill="url(#ice)" r="21.9"/><circle fill="white" r="3.1"/></g></g>
 <g transform="translate(1129.5 551.6)"><g class="star" style="animation-delay:-2.5s"><circle fill="url(#ice)" r="16.8"/><circle fill="white" r="2.4"/></g></g>
 <g transform="translate(1172.3 497.5)"><g class="star" style="animation-delay:-2.3s"><circle fill="url(#gold)" r="21.3"/><circle fill="white" r="3.0"/></g></g>
-<g transform="translate(275.0 417.5)"><g class="star" style="animation-delay:-1.7s"><circle fill="url(#ice)" r="18.7"/><circle fill="white" r="2.7"/></g></g>
 <g transform="translate(616.4 352.0)"><g class="star" style="animation-delay:-0.1s"><circle fill="url(#ice)" r="22.5"/><circle fill="white" r="3.2"/></g></g>
 <g transform="translate(1170.1 318.9)"><g class="star" style="animation-delay:-1.4s"><circle fill="url(#blue)" r="16.8"/><circle fill="white" r="2.4"/></g></g>
 <g transform="translate(1046.2 228.1)"><g class="star" style="animation-delay:-3.6s"><circle fill="url(#blue)" r="20.0"/><circle fill="white" r="2.9"/></g></g>
