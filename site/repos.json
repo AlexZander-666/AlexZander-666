@@ -10,12 +10,180 @@
   },
   "repos": [
     {
+      "id": 1514557211,
+      "name": "rank-three-lym-minimum",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T05:45:15Z",
+      "category": "math",
+      "x": 0.366102,
+      "y": 0.313677,
+      "z": -0.079081
+    },
+    {
+      "id": 1514534607,
+      "name": "cubic-gap-double-covers",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T05:44:48Z",
+      "category": "math",
+      "x": 0.250792,
+      "y": 0.352935,
+      "z": -0.586636
+    },
+    {
+      "id": 1514444627,
+      "name": "gp3-perfect-three-colourings",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T05:44:04Z",
+      "category": "math",
+      "x": -0.461494,
+      "y": 0.515384,
+      "z": -0.681787
+    },
+    {
+      "id": 1514478002,
+      "name": "connected-maximum-linear-arrangements",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T05:23:27Z",
+      "category": "math",
+      "x": -0.216499,
+      "y": 0.384939,
+      "z": 0.338567
+    },
+    {
+      "id": 1516275319,
+      "name": "induced-path-family-counts",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T05:22:59Z",
+      "category": "math",
+      "x": 0.695491,
+      "y": 0.59378,
+      "z": 0.055195
+    },
+    {
+      "id": 1521343832,
+      "name": "fixed-length-composition-gini",
+      "description": "Lean-verified normal approximation for the Gini index of a fixed-length composition",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T05:18:08Z",
+      "category": "math",
+      "x": 0.424603,
+      "y": 0.462201,
+      "z": 0.747745
+    },
+    {
+      "id": 1521327772,
+      "name": "metric-balls-mutual-pairs",
+      "description": "Lean-verified fewest closed balls with prescribed mutual nearest-neighbour pairs",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T04:55:30Z",
+      "category": "math",
+      "x": -0.464224,
+      "y": 0.388572,
+      "z": -0.207471
+    },
+    {
+      "id": 1517690880,
+      "name": "maximum-generalized-five-independent-sets",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T04:53:03Z",
+      "category": "math",
+      "x": 0.10678,
+      "y": 0.357895,
+      "z": -0.112772
+    },
+    {
+      "id": 1517766009,
+      "name": "unique-matching-minors",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T04:47:14Z",
+      "category": "math",
+      "x": -0.009141,
+      "y": 0.627289,
+      "z": -0.415452
+    },
+    {
+      "id": 1521317008,
+      "name": "alternating-eulerian-strict-log-concavity",
+      "description": "Lean-verified eventual strict 2-log-concavity of alternating Eulerian rows",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T04:41:35Z",
+      "category": "math",
+      "x": -0.412077,
+      "y": 0.651123,
+      "z": -0.284656
+    },
+    {
+      "id": 1521310716,
+      "name": "trinajstic-critical-exponent",
+      "description": "Explicit critical-exponent bound for the general Trinajstic index on trees",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T04:36:42Z",
+      "category": "math",
+      "x": -0.245379,
+      "y": 0.50532,
+      "z": 0.731917
+    },
+    {
+      "id": 1521305532,
+      "name": "subdivided-corona-tree-extrema",
+      "description": "Lean-verified minimum certified dominating sets in subdivided coronas",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T04:23:37Z",
+      "category": "math",
+      "x": 0.826071,
+      "y": 0.417714,
+      "z": -0.193261
+    },
+    {
+      "id": 1521248489,
+      "name": "signed-arch-local-limit",
+      "description": "Lean-verified signed arch local limit and lattice law",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T03:00:29Z",
+      "category": "math",
+      "x": 0.318194,
+      "y": 0.419807,
+      "z": -0.073666
+    },
+    {
+      "id": 1503158974,
+      "name": "boros-moll-interlacing",
+      "description": "Boros–Moll polynomials, first Turán transforms and consecutive degrees",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T02:54:54Z",
+      "category": "math",
+      "x": -0.029563,
+      "y": 0.667523,
+      "z": 0.307919
+    },
+    {
       "id": 1473869105,
       "name": "solved-math-problems",
       "description": "公开组合数学成果总索引 · Mathematical results, papers, version DOIs and pinned Lean projects by Bowen Zuo",
       "language": "TeX",
       "stars": 0,
-      "pushed": "2027-01-01T05:01:16Z",
+      "pushed": "2027-01-02T02:48:04Z",
       "category": "math",
       "x": -0.642187,
       "y": 0.51606,
@@ -27,23 +195,215 @@
       "description": "",
       "language": "Lean",
       "stars": 0,
-      "pushed": "2026-12-30T21:22:18Z",
+      "pushed": "2027-01-02T02:23:19Z",
       "category": "math",
       "x": -0.577619,
       "y": 0.333777,
       "z": -0.36257
     },
     {
-      "id": 1516275319,
-      "name": "induced-path-family-counts",
+      "id": 1517690710,
+      "name": "bipartite-diameter-second-trees",
       "description": "",
       "language": "Lean",
       "stars": 0,
-      "pushed": "2026-12-30T21:19:30Z",
+      "pushed": "2027-01-02T02:22:50Z",
       "category": "math",
-      "x": 0.695491,
-      "y": 0.59378,
-      "z": 0.055195
+      "x": 0.135577,
+      "y": 0.414685,
+      "z": -0.499596
+    },
+    {
+      "id": 1521218078,
+      "name": "torus-labelled-reachability",
+      "description": "Lean-verified joint reachability of seven labelled robots on a torus",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T02:12:38Z",
+      "category": "math",
+      "x": -0.341936,
+      "y": 0.260041,
+      "z": 0.528524
+    },
+    {
+      "id": 1521202410,
+      "name": "six-sphere-moment",
+      "description": "Lean proof of the minimum second moment of six unit spheres in three dimensions",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T01:52:10Z",
+      "category": "math",
+      "x": 0.016632,
+      "y": 0.246291,
+      "z": 0.870078
+    },
+    {
+      "id": 1521202275,
+      "name": "rounding-maximal-minimal-spacing",
+      "description": "Exact counterexample for a fixed-proportion upper-tail spacing claim",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T01:51:55Z",
+      "category": "math",
+      "x": -0.540849,
+      "y": 0.664618,
+      "z": -0.003463
+    },
+    {
+      "id": 1521202088,
+      "name": "uig-disconnection",
+      "description": "Lean-verified disconnection in uniform undirected growth histories",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T01:51:39Z",
+      "category": "math",
+      "x": -0.686866,
+      "y": 0.475088,
+      "z": -0.131624
+    },
+    {
+      "id": 1521201921,
+      "name": "mixed-class-staircase",
+      "description": "Lean-verified forcing of mixed classes in equitable increasing decompositions",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T01:51:24Z",
+      "category": "math",
+      "x": -0.106621,
+      "y": 0.560123,
+      "z": 0.372012
+    },
+    {
+      "id": 1521201776,
+      "name": "ding-nine-state-abelian-complexity",
+      "description": "Lean proof that Ding nine-state word abelian complexity is 2-regular",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T01:51:08Z",
+      "category": "math",
+      "x": -0.773517,
+      "y": 0.289805,
+      "z": 0.136001
+    },
+    {
+      "id": 1521201608,
+      "name": "square-triple-minimum",
+      "description": "Lean-verified minimum convex hull of a unit segment, equilateral triangle and square",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T01:50:52Z",
+      "category": "math",
+      "x": 0.145274,
+      "y": 0.244166,
+      "z": 0.526681
+    },
+    {
+      "id": 1521201437,
+      "name": "rectangle-grid-forcing-layers",
+      "description": "Lean-verified forcing layers for rectangular grid matchings",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T01:50:37Z",
+      "category": "math",
+      "x": 0.477559,
+      "y": 0.606981,
+      "z": 0.718186
+    },
+    {
+      "id": 1515928827,
+      "name": "six-row-grid-snakes",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T01:43:30Z",
+      "category": "math",
+      "x": 0.712078,
+      "y": 0.31665,
+      "z": 0.184166
+    },
+    {
+      "id": 1513774148,
+      "name": "slow-coloring-2-trees",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T01:43:13Z",
+      "category": "math",
+      "x": 0.271851,
+      "y": 0.29665,
+      "z": -0.432322
+    },
+    {
+      "id": 1513952135,
+      "name": "six-vertex-degree-monotone-saturation",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T01:35:26Z",
+      "category": "math",
+      "x": 0.729018,
+      "y": 0.476864,
+      "z": 0.348235
+    },
+    {
+      "id": 1516209836,
+      "name": "unicyclic-diameter-connected-sets",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T01:34:24Z",
+      "category": "math",
+      "x": -0.815687,
+      "y": 0.444055,
+      "z": 0.271517
+    },
+    {
+      "id": 1513628499,
+      "name": "toroidal-grids-cat-pcg",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T01:34:13Z",
+      "category": "math",
+      "x": 0.877284,
+      "y": 0.298447,
+      "z": -0.045133
+    },
+    {
+      "id": 1513630147,
+      "name": "invariant-spanning-tree-correction",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T01:34:01Z",
+      "category": "math",
+      "x": -0.197631,
+      "y": 0.684359,
+      "z": 0.199172
+    },
+    {
+      "id": 1517691372,
+      "name": "harmonic-power-mean-ratio",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T01:30:58Z",
+      "category": "math",
+      "x": 0.470081,
+      "y": 0.273473,
+      "z": -0.267833
+    },
+    {
+      "id": 1517692522,
+      "name": "perimeter-winternitz-counterexample",
+      "description": "",
+      "language": "Lean",
+      "stars": 0,
+      "pushed": "2027-01-02T01:30:33Z",
+      "category": "math",
+      "x": 0.569753,
+      "y": 0.397562,
+      "z": -0.267742
     },
     {
       "id": 1513799681,
@@ -106,18 +466,6 @@
       "z": 0.005323
     },
     {
-      "id": 1517691372,
-      "name": "harmonic-power-mean-ratio",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-30T07:48:33Z",
-      "category": "math",
-      "x": 0.470081,
-      "y": 0.273473,
-      "z": -0.267833
-    },
-    {
       "id": 1517699166,
       "name": "rectangular-packed-centers",
       "description": "",
@@ -154,30 +502,6 @@
       "z": 0.8164
     },
     {
-      "id": 1517690710,
-      "name": "bipartite-diameter-second-trees",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-30T06:50:35Z",
-      "category": "math",
-      "x": 0.135577,
-      "y": 0.414685,
-      "z": -0.499596
-    },
-    {
-      "id": 1517692522,
-      "name": "perimeter-winternitz-counterexample",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-30T06:48:32Z",
-      "category": "math",
-      "x": 0.569753,
-      "y": 0.397562,
-      "z": -0.267742
-    },
-    {
       "id": 1517695881,
       "name": "sparse-bipartite-peaks",
       "description": "",
@@ -202,30 +526,6 @@
       "z": 0.432087
     },
     {
-      "id": 1517690880,
-      "name": "maximum-generalized-five-independent-sets",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-30T06:42:02Z",
-      "category": "math",
-      "x": 0.10678,
-      "y": 0.357895,
-      "z": -0.112772
-    },
-    {
-      "id": 1516209836,
-      "name": "unicyclic-diameter-connected-sets",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-29T06:51:07Z",
-      "category": "math",
-      "x": -0.815687,
-      "y": 0.444055,
-      "z": 0.271517
-    },
-    {
       "id": 1514490886,
       "name": "inverse-folded-heights",
       "description": "",
@@ -238,18 +538,6 @@
       "z": -0.400617
     },
     {
-      "id": 1515928827,
-      "name": "six-row-grid-snakes",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-29T01:37:33Z",
-      "category": "math",
-      "x": 0.712078,
-      "y": 0.31665,
-      "z": 0.184166
-    },
-    {
       "id": 1513999242,
       "name": "unicyclic-total-k-domination",
       "description": "",
@@ -260,30 +548,6 @@
       "x": -0.682623,
       "y": 0.672728,
       "z": 0.269135
-    },
-    {
-      "id": 1514557211,
-      "name": "rank-three-lym-minimum",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-28T03:20:01Z",
-      "category": "math",
-      "x": 0.366102,
-      "y": 0.313677,
-      "z": -0.079081
-    },
-    {
-      "id": 1514534607,
-      "name": "cubic-gap-double-covers",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-28T02:53:13Z",
-      "category": "math",
-      "x": 0.250792,
-      "y": 0.352935,
-      "z": -0.586636
     },
     {
       "id": 1514521224,
@@ -310,18 +574,6 @@
       "z": 0.338578
     },
     {
-      "id": 1514478002,
-      "name": "connected-maximum-linear-arrangements",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-28T01:42:29Z",
-      "category": "math",
-      "x": -0.216499,
-      "y": 0.384939,
-      "z": 0.338567
-    },
-    {
       "id": 1513814565,
       "name": "partition-graph-ferrers-lean",
       "description": "",
@@ -332,30 +584,6 @@
       "x": -0.344035,
       "y": 0.527577,
       "z": 0.331428
-    },
-    {
-      "id": 1514444627,
-      "name": "gp3-perfect-three-colourings",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-28T00:58:25Z",
-      "category": "math",
-      "x": -0.461494,
-      "y": 0.515384,
-      "z": -0.681787
-    },
-    {
-      "id": 1513952135,
-      "name": "six-vertex-degree-monotone-saturation",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-27T16:04:43Z",
-      "category": "math",
-      "x": 0.729018,
-      "y": 0.476864,
-      "z": 0.348235
     },
     {
       "id": 1513908441,
@@ -478,18 +706,6 @@
       "z": 0.508279
     },
     {
-      "id": 1513774148,
-      "name": "slow-coloring-2-trees",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-27T13:19:32Z",
-      "category": "math",
-      "x": 0.271851,
-      "y": 0.29665,
-      "z": -0.432322
-    },
-    {
       "id": 1513628715,
       "name": "connected-sets-four-cycles",
       "description": "",
@@ -526,18 +742,6 @@
       "z": -0.514756
     },
     {
-      "id": 1513628499,
-      "name": "toroidal-grids-cat-pcg",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-27T10:54:10Z",
-      "category": "math",
-      "x": 0.877284,
-      "y": 0.298447,
-      "z": -0.045133
-    },
-    {
       "id": 1513626407,
       "name": "linear-colouring-ladders",
       "description": "",
@@ -548,18 +752,6 @@
       "x": 0.013631,
       "y": 0.477143,
       "z": 0.828703
-    },
-    {
-      "id": 1513630147,
-      "name": "invariant-spanning-tree-correction",
-      "description": "",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-27T10:51:08Z",
-      "category": "math",
-      "x": -0.197631,
-      "y": 0.684359,
-      "z": 0.199172
     },
     {
       "id": 1513625391,
@@ -644,18 +836,6 @@
       "x": -0.086588,
       "y": 0.244479,
       "z": 0.133765
-    },
-    {
-      "id": 1503158974,
-      "name": "boros-moll-interlacing",
-      "description": "Boros–Moll polynomials, first Turán transforms and consecutive degrees",
-      "language": "Lean",
-      "stars": 0,
-      "pushed": "2026-12-19T13:41:23Z",
-      "category": "math",
-      "x": -0.029563,
-      "y": 0.667523,
-      "z": 0.307919
     },
     {
       "id": 1502972231,
